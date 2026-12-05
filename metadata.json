@@ -1,0 +1,6 @@
+{
+  "name": "Digital Permit to Work",
+  "description": "Industrial safety Permit to Work management system with digital approvals, LOTO, RAMS, live monitoring, and QR verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
